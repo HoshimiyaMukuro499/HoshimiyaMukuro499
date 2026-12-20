@@ -2,7 +2,7 @@
 
 > Reading cells as dynamical systems — and building tools that make the reading reproducible.
 
-**定量生物学 · 动力系统 · 科研软件**
+**定量生物学**
 
 北京大学生命科学学院 2025 级本科生。我的兴趣在数学、物理与生命科学的交叉处：用动力系统、随机过程和统计推断理解细胞命运决定，也把分析流程做成可复现、可被他人使用的软件。
 
@@ -13,12 +13,6 @@
 - **细胞命运与动力系统**：从单细胞数据理解状态转变、吸引子与慢流形。
 - **单细胞推断**：研究 RNA velocity 速度场的闭合性、可辨识性与有限时间偏差。
 - **科研软件**：把数据分析、实验测量与课程工具做成稳定、可复现的产品。
-
-### 当前研究草稿
-
-#### *When Is an Inferred RNA-Velocity Field a Flow?*
-
-独立研究草稿，尚未投稿。围绕“从快照数据推断出的速度场，什么时候才能被视为真正的动力系统”，考察闭合性、可辨识性与吸引子支撑，并通过合成基准、受控消融和胰腺单细胞数据检验这些条件。
 
 ## 从这里开始 <sub>Start here</sub>
 
@@ -48,11 +42,6 @@
     </td>
   </tr>
 </table>
-
-## 更多作品
-
-- **[AI-assisted analysis of animal behavior](https://github.com/HoshimiyaMukuro499/AI-assisted-analysis-of-animal-behavior)** — 果蝇乙醇气味选择的团队行为学项目；我参与数据采集、DeepLabCut / OpenCV 位置分析、行为分区和统计指标计算。
-- **[cet6-vocab](https://github.com/HoshimiyaMukuro499/cet6-vocab)** — 把 Word → PDF → Git → Cloudflare Workers 串成发布流程的手机单词本；阅读端使用本地托管的 pdf.js。
 
 ## 工具箱
 
